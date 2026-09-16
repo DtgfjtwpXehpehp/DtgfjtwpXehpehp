@@ -76,7 +76,7 @@ Growing every day
 <br>
 <img src="https://img.shields.io/badge/C%23-.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
 <br>
-<img src="https://img.shields.io/badge/Kotlin-Mobile_Dev-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET_MAUI-Mobile_Dev-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
 </td>
 <td align="center" width="33%">
 <img src="https://img.icons8.com/fluency/96/000000/chat.png" width="80"/>
