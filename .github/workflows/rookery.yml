@@ -1,3 +1,4 @@
+# Put this file in your profile repo (YOUR_USERNAME/YOUR_USERNAME) at .github/workflows/rookery.yml
 name: rookery
 
 on:
