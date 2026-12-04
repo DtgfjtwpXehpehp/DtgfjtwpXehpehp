@@ -181,9 +181,9 @@ Coffee Recommendations ☕
 </div>
 
 
-<div>
-[![rookery](https://raw.githubusercontent.com/DtgfjtwpXehpehp/DtgfjtwpXehpehp/HEAD/rookery/rookery.svg)](https://github.com/DtgfjtwpXehpehp/DtgfjtwpXehpehp/issues/new?title=rookery%3A%20toss%20a%20fish&body=Hit%20submit%20and%20the%20sea%20lion%20does%20the%20rest%20%F0%9F%90%9F)
-</div>
+
+[![rookery](https://raw.githubusercontent.com/dtgfjtwpxehpehp/dtgfjtwpxehpehp/HEAD/rookery/rookery.svg)](https://github.com/dtgfjtwpxehpehp/dtgfjtwpxehpehp/issues/new?title=rookery%3A%20toss%20a%20fish&body=Hit%20submit%20and%20the%20sea%20lion%20does%20the%20rest%20%F0%9F%90%9F)
+
 
 
 
